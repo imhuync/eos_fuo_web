@@ -183,7 +183,7 @@ export default function ExamClient({ exam, isRemainder = false, onClose }: { exa
   }, [currentIndex, mode]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
-    if ((mode !== "mock" && mode !== "practice") || mode === "result" || mode === "pre" || timeLeft <= 0) return;
+    if ((mode !== "mock" && mode !== "practice") || timeLeft <= 0) return;
 
     const timer = setInterval(() => {
       setTimeLeft((prev) => {
@@ -403,7 +403,7 @@ export default function ExamClient({ exam, isRemainder = false, onClose }: { exa
   }, [registerViolation]);
 
   useEffect(() => {
-    if (!isMockExamMode || questions.length === 0 || mode === "result") return;
+    if (!isMockExamMode || questions.length === 0) return;
 
     lastFullscreenStateRef.current = Boolean(document.fullscreenElement);
     if (document.fullscreenElement) {
