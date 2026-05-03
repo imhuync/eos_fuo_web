@@ -754,7 +754,7 @@ export default function ExamClient({ exam, isRemainder = false, onClose }: { exa
               <article className="relative mr-2 min-h-0 px-1 py-0.5">
                 <div className="win-sunken absolute inset-0 overflow-auto p-1.5 text-[12px] leading-[1.35] text-[#353535] bg-[#f6f6f6]">
                   <div className="flex justify-between items-start mb-2">
-                    <div className="font-bold text-black text-[13px]">(Choose {Math.max(1, correctOptionsForCurrent.size)} answer{Math.max(1, correctOptionsForCurrent.size) > 1 ? 's' : ''})</div>
+                    <div className="text-black text-[13px]">(Choose {Math.max(1, correctOptionsForCurrent.size)} answer{Math.max(1, correctOptionsForCurrent.size) > 1 ? 's' : ''})</div>
                     {/* AI Solver UI ported back in */}
                     {(mode === "view" && !currentQuestion.answer && !aiAnswers[currentQuestion.id]) && (
                       <button
